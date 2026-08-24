@@ -97,5 +97,5 @@ Deploy recomendado no Netlify:
 
 ## Links
 
-- Site publicado: (https://condominiio-app.netlify.app/login)
+- Site publicado: https://condominiio-app.netlify.app/login
 - Repositorio GitHub: https://github.com/MecFlinsTon/Condominio-Pro

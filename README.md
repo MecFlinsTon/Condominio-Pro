@@ -95,4 +95,7 @@ Deploy recomendado no Netlify:
 - Build command: `npm run build`
 - Publish directory: `dist/condominio-app/browser`
 
-Depois de publicar, adicione aqui o link do site e o link do repositorio GitHub.
+## Links
+
+- Site publicado: (https://condominiio-app.netlify.app/login)
+- Repositorio GitHub: https://github.com/MecFlinsTon/Condominio-Pro
